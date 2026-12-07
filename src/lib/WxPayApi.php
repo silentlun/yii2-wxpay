@@ -13,8 +13,9 @@ namespace silentlun\wxpay\lib;
  * @author widyhu
  *
  */
+use yii\base\BaseObject;
 use yii\base\Exception;
-class WxPayApi
+class WxPayApi extends BaseObject
 {
 	/**
 	 * SDK版本号
